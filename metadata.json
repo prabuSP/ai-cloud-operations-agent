@@ -1,0 +1,6 @@
+{
+  "name": "CloudSentinel AI SRE Platform",
+  "description": "AI-powered SRE governance and observability platform monitoring Google Cloud infrastructure, investigating incidents, recommending remediations, and executing authorized actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
