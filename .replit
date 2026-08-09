@@ -5,8 +5,8 @@ entrypoint = "server.ts"
 channel = "stable-24.05"
 
 [deployment]
-run = ["sh", "-c", "npm run build && npm run start"]
-deploymentTarget = "cloudrun"
+build = ["sh", "-c", "npm run build"]
+run = ["sh", "-c", "npm run start"]
 
 [[ports]]
 localPort = 3000
